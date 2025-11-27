@@ -1,0 +1,137 @@
+{
+  "id": 27,
+  "slug": "muhammad-syahid-kusasih-l200230272",
+
+  "profile": {
+    "full_name": "Muhammad Syahid Kusasih",
+    "nim": "L200230272",
+    "prodi": "Teknik Informatika",
+    "angkatan": "2023",
+    "photo_url": "/foto/syahid.png",
+    "headline": "Fullstack Web Developer | Mobile & Cloud Computing Enthusiast",
+    "short_bio": "Mahasiswa Teknik Informatika UMS dengan passion dalam pengembangan aplikasi web dan mobile.",
+    "location": "Surakarta, Jawa Tengah",
+    "portfolio_url": "https://muhammadsyahid.dev",
+
+    "gallery_photos": [
+    "/foto/syahid1.jpg",
+    "/foto/syahid2.jpg",
+    "/foto/syahid3.jpg"
+  ],
+
+    "summary": [
+      "Saya adalah mahasiswa Teknik Informatika Universitas Muhammadiyah Surakarta yang tertarik pada dunia teknologi, khususnya pengembangan aplikasi berbasis web dan mobile. Saya terus berusaha mengembangkan skill dalam pemrograman sekaligus memahami konsep pengembangan perangkat lunak modern seperti REST API, Cloud Computing dan DevOps.",
+      "Selain menjadi software developer, saya juga memiliki ketertarikan pada UI/UX design untuk menghadirkan pengalaman pengguna yang optimal. Saya memiliki semangat belajar tinggi dan selalu antusias berkolaborasi dalam proyek untuk menciptakan solusi yang berdampak."
+    ]
+  },
+
+  "skills": [
+    {
+      "id": 1,
+      "name": "ReactJS",
+      "category": "technical",
+      "level": "advanced",
+      "is_main": true,
+      "years_of_experience": 2,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"
+    },
+    {
+      "id": 2,
+      "name": "Django REST Framework",
+      "category": "technical",
+      "level": "intermediate",
+      "is_main": true,
+      "years_of_experience": 1,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg"
+    },
+    {
+      "id": 3,
+      "name": "Tailwind CSS",
+      "category": "technical",
+      "level": "advanced",
+      "is_main": false,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tailwindcss/tailwindcss-plain.svg"
+    },
+    {
+      "id": 4,
+      "name": "JavaScript",
+      "category": "technical",
+      "level": "advanced",
+      "is_main": true,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"
+    },
+    {
+      "id": 5,
+      "name": "Node.js",
+      "category": "technical",
+      "level": "intermediate",
+      "is_main": true,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"
+    },
+    {
+      "id": 6,
+      "name": "PostgreSQL",
+      "category": "technical",
+      "level": "intermediate",
+      "is_main": false,
+      "icon_url": "https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"
+    }
+  ],
+
+ "experiences": [
+  {
+    "id": 101,
+    "title": "Frontend Developer",
+    "organization": "Freelance Project",
+    "experience_type": "project",
+    "start_date": "2024-08-01",
+    "end_date": null,
+    "is_current": true,
+    "description": "Mengembangkan aplikasi web responsive menggunakan React dan Tailwind CSS.",
+    "technologies": ["ReactJS", "Tailwind CSS"],
+    "image_url": "https://cdn.example.com/projects/frontend-app.png"
+  },
+  {
+    "id": 102,
+    "title": "Web Developer Intern",
+    "organization": "UMS IT Center",
+    "experience_type": "internship",
+    "start_date": "2024-02-01",
+    "end_date": "2024-06-30",
+    "is_current": false,
+    "description": "Membangun dan memelihara website internal kampus dengan fokus pada peningkatan UI/UX dan kecepatan loading.",
+    "technologies": ["HTML", "CSS", "JavaScript", "PHP", "MySQL"],
+    "image_url": "https://cdn.example.com/company/ums-itcenter.png"
+  },
+  {
+    "id": 103,
+    "title": "IT Support",
+    "organization": "UMS Fakultas Teknik",
+    "experience_type": "part-time",
+    "start_date": "2023-08-01",
+    "end_date": "2024-01-30",
+    "is_current": false,
+    "description": "Membantu troubleshooting jaringan dan komputer serta mensupport kegiatan laboratorium dan administrasi IT.",
+    "technologies": ["Networking", "Troubleshooting"],
+    "image_url": "https://cdn.example.com/organization/lab-it.png"
+  },
+  {
+    "id": 104,
+    "title": "Web Development Division Member",
+    "organization": "UKM Informatika UMS",
+    "experience_type": "organization",
+    "start_date": "2023-01-01",
+    "end_date": "2023-12-31",
+    "is_current": false,
+    "description": "Berpartisipasi dalam pengembangan website dan pelatihan internal terkait pemrograman web.",
+    "technologies": ["JavaScript", "UI/UX"],
+    "image_url": "https://cdn.example.com/logo/ukm-informatika.png"
+  }
+],
+
+
+  "statistics": {
+    "views_count": 0,
+    "profile_complete_percent": 100
+  }
+}
